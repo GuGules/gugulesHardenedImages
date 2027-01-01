@@ -1,5 +1,6 @@
 FROM alpine:3.25.1
 
 RUN apk add aspnetcore10-runtime
+RUN apk update; apk upgrade
 
 USER daemon
