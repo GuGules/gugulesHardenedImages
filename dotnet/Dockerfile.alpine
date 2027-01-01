@@ -6,4 +6,6 @@ ENV DOTNET_VERSION=${FRAMEWORK_VERSION}
 
 RUN apk add dotnet${DOTNET_VERSION}-sdk
 
+RUN apk update; apk upgrade
+
 USER daemon
